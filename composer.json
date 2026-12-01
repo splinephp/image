@@ -1,0 +1,70 @@
+{
+    "name": "spline/image",
+    "description": "Image processing for PHP: dimensions and EXIF, resizing and cropping with GD, ImageMagick or libvips",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "image",
+        "thumbnail",
+        "resize",
+        "crop",
+        "gd",
+        "imagemagick",
+        "libvips",
+        "vips",
+        "exif",
+        "focal-point",
+        "srcset"
+    ],
+    "homepage": "https://splinephp.com",
+    "support": {
+        "issues": "https://github.com/splinephp/image/issues",
+        "source": "https://github.com/splinephp/image",
+        "email": "splinephp@gmail.com"
+    },
+    "authors": [
+        {
+            "name": "Maarten Thiebou"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11",
+        "phpstan/phpstan": "^2.2",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "jcupitt/vips": "^2.4",
+        "friendsofphp/php-cs-fixer": "^3.64"
+    },
+    "suggest": {
+        "ext-exif": "Required for reading EXIF metadata and auto-orienting photos",
+        "ext-fileinfo": "Required for detecting MIME types from file contents rather than the file extension",
+        "ext-gd": "Required for the GD darkroom — resizing, cropping and converting images",
+        "ext-ffi": "Required for the libvips darkroom — loading libvips through jcupitt/vips",
+        "jcupitt/vips": "Required for the libvips darkroom — the libvips binding (^2.4)"
+    },
+    "autoload": {
+        "psr-4": {
+            "Spline\\Image\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Spline\\Image\\Tests\\": "tests/"
+        },
+        "exclude-from-classmap": [
+            "tests/Unit/fixtures/"
+        ]
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit --no-coverage",
+        "test:coverage": "php -d xdebug.mode=coverage ./vendor/bin/phpunit --stderr --coverage-html=tests/coverage",
+        "stan": "@php -d memory_limit=1G vendor/bin/phpstan analyse --configuration phpstan.php",
+        "fix": "vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php --verbose",
+        "cs": "vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php --dry-run --diff"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
