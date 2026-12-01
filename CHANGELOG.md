@@ -9,7 +9,7 @@ behaviour may change in any minor release.
 
 ## [Unreleased]
 
-## [0.1.0] - Unreleased
+## [0.1.0] - 2026-12-01
 
 Initial public release. Requires PHP 8.4 with `ext-mbstring`. GD, ImageMagick
 and libvips are optional: install the one your darkroom uses.
