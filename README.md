@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/images/spline-logo-white.svg">
+    <img src=".github/images/spline-logo-black.svg" alt="Spline" width="400">
+  </picture>
+</p>
+
 # Spline Image
 
 [![CI](https://img.shields.io/github/actions/workflow/status/splinephp/image/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/splinephp/image/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg?style=flat-square)](https://opensource.org/licenses/MIT) [![codecov](https://img.shields.io/codecov/c/github/splinephp/image?style=flat-square)](https://codecov.io/gh/splinephp/image)
